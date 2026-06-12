@@ -115,7 +115,7 @@ public class CartActivity extends BaseActivity {
             }
 
             // DAPATKAN TOKEN BARU DARI POSTMAN
-            String NEW_DEMO_TOKEN = "ac61d6cb-177a-4b1f-b234-a2c80e577c1a"; // <-- GANTI INI DENGAN TOKEN BARU
+            String NEW_DEMO_TOKEN = "cb196c9c-8e30-42be-bcb8-1b77862cf227"; // <-- GANTI INI DENGAN TOKEN BARU
 
             Log.d(TAG, "Mode Demo: Langsung menyimpan pesanan...");
             saveOrderToFirebase("Menunggu Pembayaran");
